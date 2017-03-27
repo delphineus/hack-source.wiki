@@ -1,6 +1,6 @@
 Throughout the junior phase of the 22nd installation of Hack Reactor Remote, students posted all sorts of helpful resources on the only sharing device available to them: Slack. Slack is wonderful for communicating with colleagues and organizing people, but a miserable replacement for any sort of information library. Slack saves only the most recent hundred posts, and provides no means for categorizing any of them, besides initiating a new thread for a particular topic. 
 
-HackSource provides a means for contributing, storing, prioritizing and categorizing resources useful to any Hack Reactor student.
+HackSource is the place for storing, prioritizing and categorizing resources useful to any Hack Reactor student.
 
 ### Contributing
 Users can post new resources by simply providing a link and selecting the germane category from a dropdown list. Thanks to the good people at OpenGraph, the resource appears in the virtual catalog as an information-rich object, with a title, thumbnail image and summary. Alternatively, users can provide this information themselves. 
