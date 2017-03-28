@@ -30,7 +30,3 @@ _`server/githubAuth.js` is using ^ these credentials_
 
 8. access the server locally through `http://127.0.0.1:3000`  
 _if you have issues loading the stylesheet, verify that you're using `http` and not `https` in the address bar_
-
----
-
-For more information on setting up the database see: [[database|database]]
