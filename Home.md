@@ -4,17 +4,17 @@ If you're inheriting our Greenfield project, make sure to check out the Server s
 
 Please visit the following for more information:
 
-### [[1. Getting Started|1. Getting Started]]
+### [[Getting Started|* Getting Started]]
 
  
-###[[Longterm Product Vision|Longterm Product Vision]]###
+### [[Longterm Product Vision|Longterm Product Vision]]
 
  
-###[[MVP Product Vision|MVP Product Vision]]###
+### [[MVP Product Vision|MVP Product Vision]]
 
 
-###[[Server|Server]]###
+### [[Database|Database]]
 
  
-###[[Style Guide Notes|Style Guide Notes]]###
+### [[Style Guide Notes|Style Guide Notes]]
  
