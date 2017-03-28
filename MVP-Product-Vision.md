@@ -18,7 +18,7 @@ The virtual catalog can be navigated a number of ways: by date added, by crowd s
 
 And while the library is open to the whole internet, only users with github accounts can make any sort of contribution to the library or to any resource's popularity.
 
-To accomplish the above objectives, a suite of Angular directives were developed.
+To accomplish the above objectives, a suite of Angular directives were developed.  Each directive has its own controller. Many of these controllers use factory functions. All factories live in the services file. Each directive has its own folder, which comes with instructions describing much of the information provided here in the wiki.
 
 ## [[Adding Resources|Adding Resources]]
 
