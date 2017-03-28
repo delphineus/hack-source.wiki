@@ -11,7 +11,7 @@
 * _homepage url: http://127.0.0.1:3000_  
 * _authorization callback url: http://127.0.0.1:3000/auth/github/callback_
 
-5. add a `github-config.js` to your `server/config` folder
+5. add a `github-config.js` file to your `server/config` folder
 _verify that this file is in your `.gitignore`_
 
 6. add the following to `github-config.js`
