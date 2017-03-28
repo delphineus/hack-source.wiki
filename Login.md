@@ -1,1 +1,0 @@
-Logging in depends on GitHub OAuth protocols. User sessions are stored with passport middleware.
