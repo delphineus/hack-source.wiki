@@ -6,9 +6,9 @@ Please visit the following for more information:
 
 ### [[Getting Started|* Getting Started]]
  
-### [[Longterm Product Vision|Longterm Product Vision]]
+### [[Longterm Product Vision|notes: Longterm Product Vision]]
  
-### [[MVP Product Vision|MVP Product Vision]]
+### [[MVP Product Vision|notes: MVP Product Vision]]
  
-### [[Style Guide Notes|Style Guide Notes]]
+### [[Style Guide Notes|notes: Style Guide Notes]]
  
