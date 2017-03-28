@@ -15,8 +15,6 @@ _If you choose something other than PostgreSQL, be sure to update your dependenc
 
 So easy.  The folder ```migrations``` includes the scripts that initially set up the seeder database. The ```seeders``` folder contains the seed data.
 
-With the database seeded, we can discuss the [[routes|routes]]
-
 
 
 
