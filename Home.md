@@ -5,16 +5,10 @@ If you're inheriting our Greenfield project, make sure to check out the Server s
 Please visit the following for more information:
 
 ### [[Getting Started|* Getting Started]]
-
  
 ### [[Longterm Product Vision|Longterm Product Vision]]
-
  
 ### [[MVP Product Vision|MVP Product Vision]]
-
-
-### [[Database|Database]]
-
  
 ### [[Style Guide Notes|Style Guide Notes]]
  
