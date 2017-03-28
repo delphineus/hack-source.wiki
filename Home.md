@@ -4,7 +4,7 @@ If you're inheriting our Greenfield project, make sure to check out the Server s
 
 Please visit the following for more information:
 
-###[[Build Process|Build Process]]###
+###[1. Getting Started](1. Getting Started)###
 
  
 ###[[Longterm Product Vision|Longterm Product Vision]]###
