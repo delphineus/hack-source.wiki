@@ -1,6 +1,6 @@
-Welcome to the HackSource wiki!
+## Welcome to the HackSource wiki!
 
-Begin Here:
+**Begin Here:**
 
 ### [[Getting Started|* Getting Started]]
 
